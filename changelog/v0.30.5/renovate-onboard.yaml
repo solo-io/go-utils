@@ -1,0 +1,7 @@
+changelog:
+  - type: NON_USER_FACING
+    description: |
+      Add a Renovate config that opens dependency bump PRs for the Go modules,
+      and the script that writes their changelog files.
+    issueLink: https://github.com/solo-io/solo-tools/issues/842
+    resolvesIssue: false

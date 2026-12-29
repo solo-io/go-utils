@@ -1,0 +1,72 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  // Bumps the direct Go modules on main. Renovate runs from solo-io/solo-tools
+  // (docs/renovate.md there), which also sets the shared defaults: no PR
+  // limits, semantic commits and majors behind the Dependency Dashboard.
+  //
+  // go-utils is a library: each require is a floor for every module that
+  // imports it, so only patches open on their own.
+
+  enabledManagers: ['gomod'],
+  vulnerabilityAlerts: { enabled: false },
+  postUpdateOptions: ['gomodTidy'],
+  labels: ['dependencies'],
+
+  // Skip releases that need a newer Go than go.mod: importers would inherit it.
+  constraintsFiltering: 'strict',
+
+  // Otherwise a minor that waits for approval hides the available patch.
+  separateMinorPatch: true,
+
+  // On a release, changelog-bot moves the changelog file on every open PR with
+  // commits of its own. Without this, Renovate would treat the branch as
+  // edited by a person and stop updating it.
+  gitIgnoredAuthors: [
+    'changelog-bot',
+    '52005439+solo-changelog-bot[bot]@users.noreply.github.com',
+  ],
+
+  // changelog-bot is a required check and wants one changelog file on every PR.
+  // Renovate writes the list of bumps to a file, runs the make target, and
+  // commits the changelog file that hack/renovate-changelog.sh writes from it.
+  postUpgradeTasks: {
+    commands: ['make renovate-post-upgrade'],
+    dataFileTemplate: '{"branch":"{{{branchName}}}","bumps":[{{#each upgrades}}{{#unless @first}},{{/unless}}{"name":"{{{depName}}}","to":"{{#if newVersion}}{{{newVersion}}}{{else}}{{{newValue}}}{{/if}}"}{{/each}}]}',
+    fileFilters: ['changelog/**'],
+    executionMode: 'branch',
+  },
+
+  packageRules: [
+    {
+      description: 'Go modules: patches, one PR',
+      matchManagers: ['gomod'],
+      matchUpdateTypes: ['patch'],
+      groupName: 'Go modules (patch)',
+      group: { branchTopic: 'go-modules-patch' },
+    },
+    {
+      description: 'Go modules: minors wait for approval on the Dependency Dashboard',
+      matchManagers: ['gomod'],
+      matchUpdateTypes: ['minor'],
+      dependencyDashboardApproval: true,
+    },
+    {
+      description: 'Commit pins (pseudo-versions) are moved by hand',
+      matchManagers: ['gomod'],
+      matchUpdateTypes: ['digest'],
+      enabled: false,
+    },
+    {
+      description: 'Replace directives are deliberate pins',
+      matchManagers: ['gomod'],
+      matchDepTypes: ['replace'],
+      enabled: false,
+    },
+    {
+      description: 'The Go version is raised by hand: importers inherit it',
+      matchManagers: ['gomod'],
+      matchDepTypes: ['golang', 'toolchain'],
+      enabled: false,
+    },
+  ],
+}
