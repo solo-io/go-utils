@@ -3,7 +3,7 @@ module github.com/solo-io/go-utils
 go 1.26.5
 
 require (
-	cloud.google.com/go/pubsub v1.50.2
+	cloud.google.com/go/pubsub v1.50.4
 	cloud.google.com/go/storage v1.63.1
 	contrib.go.opencensus.io/exporter/prometheus v0.1.0
 	github.com/Masterminds/semver/v3 v3.1.1
@@ -13,7 +13,7 @@ require (
 	github.com/fgrosse/zaptest v1.1.0
 	github.com/fsouza/fake-gcs-server v1.55.1
 	github.com/ghodss/yaml v1.0.0
-	github.com/go-git/go-git/v5 v5.4.1
+	github.com/go-git/go-git/v5 v5.4.2
 	github.com/gogo/protobuf v1.3.2
 	github.com/golang/mock v1.6.0
 	github.com/golang/protobuf v1.5.4
@@ -25,30 +25,30 @@ require (
 	github.com/mitchellh/go-homedir v1.1.0
 	github.com/mitchellh/hashstructure v1.0.0
 	github.com/mitchellh/mapstructure v1.5.0
-	github.com/onsi/ginkgo/v2 v2.20.1
+	github.com/onsi/ginkgo/v2 v2.20.2
 	github.com/onsi/gomega v1.35.1
-	github.com/palantir/go-baseapp v0.2.3
-	github.com/palantir/go-githubapp v0.5.0
-	github.com/pelletier/go-toml v1.9.3
+	github.com/palantir/go-baseapp v0.2.4
+	github.com/palantir/go-githubapp v0.5.1
+	github.com/pelletier/go-toml v1.9.5
 	github.com/pkg/errors v0.9.1
 	github.com/rotisserie/eris v0.1.1
 	github.com/rs/zerolog v1.18.0
-	github.com/sirupsen/logrus v1.9.3
+	github.com/sirupsen/logrus v1.9.4
 	github.com/spf13/afero v1.15.0
 	github.com/spf13/cobra v1.8.1
-	github.com/spf13/pflag v1.0.5
-	github.com/yuin/goldmark v1.4.13
+	github.com/spf13/pflag v1.0.10
+	github.com/yuin/goldmark v1.4.15
 	go.opencensus.io v0.24.0
-	go.uber.org/zap v1.27.0
+	go.uber.org/zap v1.27.1
 	goji.io v2.0.2+incompatible
 	golang.org/x/mod v0.37.0
 	golang.org/x/oauth2 v0.36.0
 	golang.org/x/sync v0.22.0
 	golang.org/x/tools v0.47.0
 	google.golang.org/api v0.289.0
-	google.golang.org/grpc v1.82.1
-	google.golang.org/protobuf v1.36.11
-	gopkg.in/AlecAivazis/survey.v1 v1.8.2
+	google.golang.org/grpc v1.82.2
+	google.golang.org/protobuf v1.36.12
+	gopkg.in/AlecAivazis/survey.v1 v1.8.8
 	gopkg.in/src-d/go-git.v4 v4.10.0
 	gopkg.in/yaml.v2 v2.4.0
 )

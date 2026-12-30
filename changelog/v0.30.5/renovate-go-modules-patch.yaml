@@ -1,0 +1,66 @@
+changelog:
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "cloud.google.com"
+    dependencyRepo: "go/pubsub"
+    dependencyTag: "v1.50.4"
+    description: "Bump cloud.google.com/go/pubsub to v1.50.4"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "go-git"
+    dependencyRepo: "go-git"
+    dependencyTag: "v5.4.2"
+    description: "Bump github.com/go-git/go-git/v5 to v5.4.2"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "onsi"
+    dependencyRepo: "ginkgo"
+    dependencyTag: "v2.20.2"
+    description: "Bump github.com/onsi/ginkgo/v2 to v2.20.2"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "palantir"
+    dependencyRepo: "go-baseapp"
+    dependencyTag: "v0.2.4"
+    description: "Bump github.com/palantir/go-baseapp to v0.2.4"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "palantir"
+    dependencyRepo: "go-githubapp"
+    dependencyTag: "v0.5.1"
+    description: "Bump github.com/palantir/go-githubapp to v0.5.1"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "pelletier"
+    dependencyRepo: "go-toml"
+    dependencyTag: "v1.9.5"
+    description: "Bump github.com/pelletier/go-toml to v1.9.5"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "sirupsen"
+    dependencyRepo: "logrus"
+    dependencyTag: "v1.9.4"
+    description: "Bump github.com/sirupsen/logrus to v1.9.4"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "spf13"
+    dependencyRepo: "pflag"
+    dependencyTag: "v1.0.10"
+    description: "Bump github.com/spf13/pflag to v1.0.10"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "yuin"
+    dependencyRepo: "goldmark"
+    dependencyTag: "v1.4.15"
+    description: "Bump github.com/yuin/goldmark to v1.4.15"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "go.uber.org"
+    dependencyRepo: "zap"
+    dependencyTag: "v1.27.1"
+    description: "Bump go.uber.org/zap to v1.27.1"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "google.golang.org"
+    dependencyRepo: "grpc"
+    dependencyTag: "v1.82.2"
+    description: "Bump google.golang.org/grpc to v1.82.2"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "google.golang.org"
+    dependencyRepo: "protobuf"
+    dependencyTag: "v1.36.12"
+    description: "Bump google.golang.org/protobuf to v1.36.12"
+  - type: DEPENDENCY_BUMP
+    dependencyOwner: "gopkg.in"
+    dependencyRepo: "AlecAivazis/survey.v1"
+    dependencyTag: "v1.8.8"
+    description: "Bump gopkg.in/AlecAivazis/survey.v1 to v1.8.8"
